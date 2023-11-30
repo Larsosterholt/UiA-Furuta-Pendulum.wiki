@@ -1,5 +1,5 @@
 # Furuta Pendulum Project Wiki
-THIS DOCUMENTATION IS UNDER CONSTRUCTION AND NOT FINISHED!
+THIS DOCUMENTATION IS UNDER CONSTRUCTION AND ARE NOT FINISHED!
 
 
 ![The Furuta Pendulum](https://github.com/Larsosterholt/UIA-Furuta-Pendulum/blob/main/figures/pendulum.jpg)
