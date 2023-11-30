@@ -8,4 +8,4 @@ Welcome to the Furuta Pendulum Project Wiki. This project, developed at the Univ
 - **Bill of Materials (BOM)**: A comprehensive list of items required for the project.
 - **Programming Guide**: Details on how to program and control the Furuta Pendulum, with insights into control theory concepts.
 
-![Placeholder for Project Image](link_to_image)
+![Placeholder for Project Image](https://github.com/Larsosterholt/UIA-Furuta-Pendulum/blob/main/figures/pendulum.jpg)
