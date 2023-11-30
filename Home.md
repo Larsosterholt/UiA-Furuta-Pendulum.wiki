@@ -9,5 +9,3 @@ Welcome to the Furuta Pendulum Project Wiki. This project, developed at the Univ
 - **Programming Guide**: Details on how to program and control the Furuta Pendulum, with insights into control theory concepts.
 
 ![Placeholder for Project Image](link_to_image)
-
-For more information or if you have any questions, feel free to [contact us](link_to_contact_page).
