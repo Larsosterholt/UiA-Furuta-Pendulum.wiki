@@ -5,8 +5,6 @@ Welcome to the Furuta Pendulum Project Wiki. This project, developed at the Univ
 
 ## Navigating the Documentation
 
-- **Assembly Guide**: Step-by-step instructions for assembling the Furuta Pendulum, including links to 3D print files and a list of necessary components.
-- **Bill of Materials (BOM)**: A comprehensive list of items required for the project.
-- **Programming Guide**: Details on how to program and control the Furuta Pendulum, with insights into control theory concepts.
-
-
+- [**Assembly Guide**](./Assembly_Guide.md): Step-by-step instructions for assembling the Furuta Pendulum, including links to 3D print files and a list of necessary components.
+- [**Bill of Materials (BOM)**](./Bill_of_Materials.md): A comprehensive list of items required for the project.
+- [**Programming Guide**](./Programming_Control_Theory.md): Details on how to program and control the Furuta Pendulum, with insights into control theory concepts.
