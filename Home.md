@@ -1,7 +1,7 @@
 # Furuta Pendulum Project Wiki
 ![The Furuta Pendulum](https://github.com/Larsosterholt/UIA-Furuta-Pendulum/blob/main/figures/pendulum.jpg)
 
-Welcome to the Furuta Pendulum Project Wiki. This project, developed at the University of Agder (UiA), is focused on creating a Furuta Pendulum. The goal is to make this system understandable and accessible, using cost-effective materials and components.
+Welcome to the Furuta Pendulum Project Wiki. This project is focused on creating a Furuta Pendulum. The goal is to make this system understandable and accessible, using cost-effective materials and components.
 
 ## Navigating the Documentation
 
