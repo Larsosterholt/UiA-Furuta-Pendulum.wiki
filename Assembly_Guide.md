@@ -4,7 +4,7 @@ This guide provides steps for assembling the Furuta Pendulum.
 
 ## Required Components
 
-Refer to the [Bill of Materials](link_to_BOM_page) for a complete list of parts needed.
+Refer to the [Bill of Materials](https://github.com/Larsosterholt/UiA-Furuta-Pendulum/wiki/Bill_of_Materials) for a complete list of parts needed.
 
 ## 3D Printing Files
 
