@@ -5,7 +5,7 @@ The following table lists all the components required for the Furuta Pendulum pr
 
 | Item No. | Part Name             | Quantity | Source Link       |
 |----------|-----------------------|----------|-------------------|
-| 1        | 3D Printed Parts      | Various  | [Link](3D_file_link) |
+| 1        | 3D Printed Parts      | Various  | [Link](https://github.com/Larsosterholt/UiA-Furuta-Pendulum/tree/main/parts/printable_3mf_files) |
 | 2        | Motor (Type A)        | 1        | [Link](motor_type_A_link) |
 | 3        | Motor (Type B)        | 1        | [Link](motor_type_B_link) |
 | 4        | Motor (Type C)        | 1        | [Link](motor_type_C_link) |
