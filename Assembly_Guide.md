@@ -1,6 +1,6 @@
 # Assembly Guide for the Furuta Pendulum
 
-This guide provides detailed steps for assembling the Furuta Pendulum.
+This guide provides steps for assembling the Furuta Pendulum.
 
 ## Required Components
 
