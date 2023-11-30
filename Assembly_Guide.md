@@ -18,5 +18,3 @@ Download the 3D printing files [here](link_to_3D_files).
 
 ![Placeholder for Assembly Image](link_to_image)
 
-Ensure all parts are securely fastened. For any assembly issues, refer to the [FAQs](link_to_FAQ_page) or [contact us](link_to_contact_page).
-
