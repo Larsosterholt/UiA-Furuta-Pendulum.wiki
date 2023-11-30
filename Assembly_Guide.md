@@ -8,7 +8,7 @@ Refer to the [Bill of Materials](https://github.com/Larsosterholt/UiA-Furuta-Pen
 
 ## 3D Printing Files
 
-Download the 3D printing files [here](link_to_3D_files).
+Download the 3D printing files [here](https://github.com/Larsosterholt/UiA-Furuta-Pendulum/tree/main/parts/printable_3mf_files).
 
 ## Assembly Steps
 
