@@ -12,9 +12,6 @@ Download the 3D printing files [here](https://github.com/Larsosterholt/UiA-Furut
 
 ## Assembly Steps
 
-1. Step one...
-2. Step two...
-3. ...
 
-![Placeholder for Assembly Image](link_to_image)
+![Main image](https://github.com/Larsosterholt/UiA-Furuta-Pendulum/blob/main/parts/Solidworks_composer_files/SOLIDWORKSComposer1/SOLIDWORKSComposer1_View%201.svg)
 
