@@ -18,8 +18,19 @@ The motor shaft adapter is preferred printing with SLA. Different 3D printer hav
 ## Assembly Instructions
 
 
-### ttt
+### Pendulum Subassembly 
 
+<div>
+<img src="https://github.com/Larsosterholt/UiA-Furuta-Pendulum/blob/main/figures/sub_assembly_pendulum_View%2014.jpg" width="800"/>
+</div>
+
+### Motor Housing Subassembly
+
+<div>
+<img src="https://github.com/Larsosterholt/UiA-Furuta-Pendulum/blob/main/figures/SOLIDWORKSComposer3_View%2019.jpg" width="800"/>
+</div>
+
+### Main Assembly 
 
 <div>
 <img src="https://github.com/Larsosterholt/UiA-Furuta-Pendulum/blob/main/figures/SOLIDWORKSComposer1_View%204.jpg" width="800"/>
