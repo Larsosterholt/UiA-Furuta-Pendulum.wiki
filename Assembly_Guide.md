@@ -39,9 +39,9 @@ The motor shaft adapter is preferred printing with SLA. Different 3D printer hav
 <img src="https://github.com/Larsosterholt/UiA-Furuta-Pendulum/blob/main/figures/SOLIDWORKSComposer3_View%2019.jpg" width="800"/>
 </div>
 
-Use a soldering iron to melt the thread insert into the plastic of the motor housing.
-Use the screw provided with the motor to secure it to the motor housing (not shown in the figure).
-Guide the wire of the slip ring through the holes in the motor housing (wires not shown in the figure) and secure the slip ring with three M3x10mm bolts.
+1. Use a soldering iron to melt the thread insert into the plastic of the motor housing.
+2. Use the screw provided with the motor to secure it to the motor housing (not shown in the figure).
+3. Guide the wire of the slip ring through the holes in the motor housing (wires not shown in the figure) and secure the slip ring with three M3x10mm bolts.
 
 ### Main Assembly 
 
