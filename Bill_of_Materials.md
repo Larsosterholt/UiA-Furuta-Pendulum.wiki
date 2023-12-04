@@ -5,7 +5,7 @@ The following table lists all the components required for the Furuta Pendulum pr
 
 | Item No. | Part Name             | Quantity | Source Link       |
 |----------|-----------------------|----------|-------------------|
-| 1        | 3D Printed Parts      | Various  | [Link](https://github.com/Larsosterholt/UiA-Furuta-Pendulum/tree/main/parts/printable_3mf_files) (.3mf) [Link](https://github.com/Larsosterholt/UiA-Furuta-Pendulum/tree/main/parts/printable_stl_files) (.stl)|
+| 1        | 3D Printed Parts      | Various  | [Link](https://github.com/Larsosterholt/UiA-Furuta-Pendulum/tree/main/parts/printable_3mf_files) (.3mf),  [Link](https://github.com/Larsosterholt/UiA-Furuta-Pendulum/tree/main/parts/printable_stl_files) (.stl)|
 | 2        | Motor (Type 1) DIGILENT 290-006       | 1        | [Link](https://no.farnell.com/en-NO/digilent/290-006/dc-motor-12v-789rpm-1-19-gearbox/dp/2528804)|
 | 3        | Motor (Type 2) Adafruit 4416       | 1        | [Link](https://www.digikey.com/en/products/detail/adafruit-industries-llc/4416/11476034) |
 | 4        | Motor (Type 3) Seed Studio 114090047       | 1        | [Link](https://www.digikey.com/en/products/detail/seeed-technology-co-ltd/114090047/10385088) |
