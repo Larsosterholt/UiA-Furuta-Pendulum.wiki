@@ -15,8 +15,10 @@ Download the 3D printing files in .3mf format [here](https://github.com/Larsoste
 
 The motor shaft adapter is preferred printing with SLA. Different 3D printer have different calibration and tolerances, if there are problems with tolerances CAD files (.SLDPRT) can be found [here](https://github.com/Larsosterholt/UiA-Furuta-Pendulum/tree/main/parts/CAD_parts_for_printing).
 
-## Assembly Steps
+## Assembly Instructions
 
+
+### ttt
 
 
 <div>
