@@ -11,7 +11,7 @@ Refer to the [Bill of Materials](https://github.com/Larsosterholt/UiA-Furuta-Pen
 
 ## 3D Printing Files
 
-Download the 3D printing files in .3mf format [here](https://github.com/Larsosterholt/UiA-Furuta-Pendulum/tree/main/parts/printable_3mf_files) and in .stl format [here](https://github.com/Larsosterholt/UiA-Furuta-Pendulum/tree/main/parts/printable_stl_files).
+Download the 3D printing files in .3mf format [here](https://github.com/Larsosterholt/UiA-Furuta-Pendulum/tree/main/parts/printable_3mf_files) or in .stl format [here](https://github.com/Larsosterholt/UiA-Furuta-Pendulum/tree/main/parts/printable_stl_files).
 
 The motor shaft adapter is preferred printing with SLA. Different 3D printer have different calibration and tolerances, if there are problems with tolerances CAD files (.SLDPRT) can be found [here](https://github.com/Larsosterholt/UiA-Furuta-Pendulum/tree/main/parts/CAD_parts_for_printing).
 
