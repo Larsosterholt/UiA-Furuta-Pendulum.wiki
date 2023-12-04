@@ -24,7 +24,7 @@ The motor shaft adapter is preferred printing with SLA. Different 3D printer hav
 <img src="https://github.com/Larsosterholt/UiA-Furuta-Pendulum/blob/main/figures/sub_assembly_pendulum_View%2014.jpg" width="800"/>
 </div>
 
-1. Press the bearing into the "double_bearing_housing."
+1. Press the bearings into the "double_bearing_housing."
 2. Press the magnet into the "magnet_holder."
 3. Insert both carbon fiber rods into the elbow joint. Use glue if necessary for a secure fit.
 4. Slide one of the carbon fiber rods through both bearings. Attach the "magnet_holder" to the tip of this rod.
@@ -48,4 +48,8 @@ The motor shaft adapter is preferred printing with SLA. Different 3D printer hav
 <div>
 <img src="https://github.com/Larsosterholt/UiA-Furuta-Pendulum/blob/main/figures/SOLIDWORKSComposer1_View%204.jpg" width="800"/>
 </div>
+
+1. Press the motor shaft adapter through the hollow slip ring and onto the motor shaft. Ensure the D-slot is aligned before pressing, and apply counter pressure on the motor, not on the plastic of the motor housing.
+2. Guide the wires from the slip ring, motor, and encoder through the PVC pipe and out of the hole in the bottom base. The wires will need to be extended.
+3. Press the motor housing and base onto the PVC pipe.
 
