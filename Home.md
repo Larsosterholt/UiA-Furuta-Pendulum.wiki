@@ -10,4 +10,4 @@ Welcome to the Furuta Pendulum Project Wiki. This project is focused on creating
 
 - [**Assembly Guide**](https://github.com/Larsosterholt/UiA-Furuta-Pendulum/wiki/Assembly_Guide): Step-by-step instructions for assembling the Furuta Pendulum, including links to 3D print files and a list of necessary components.
 - [**Bill of Materials (BOM)**](https://github.com/Larsosterholt/UiA-Furuta-Pendulum/wiki/Bill_of_Materials): A list of items required for the project.
-- [**Programming Guide**](./Programming_Control_Theory.md): TODO!
+- [**Programming Guide**](https://github.com/Larsosterholt/UiA-Furuta-Pendulum/wiki/Programming_Guide.md): TODO!
