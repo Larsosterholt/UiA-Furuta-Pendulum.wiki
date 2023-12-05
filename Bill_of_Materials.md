@@ -14,5 +14,7 @@ The following table lists all the components required for the Furuta Pendulum pr
 | 7        | L298N H-Bridge Motor-Driver       | 1        | [Link](https://www.aliexpress.com/item/1005005973950288.html?spm=a2g0o.productlist.main.1.383b55a7yYer1v&algo_pvid=ac8a8c2c-51a9-474d-8f1f-f9e537e9af65&aem_p4p_detail=202312050017314458330751035420000061231&algo_exp_id=ac8a8c2c-51a9-474d-8f1f-f9e537e9af65-0&pdp_npi=4%40dis%21NOK%2160.88%215.27%21%21%2140.23%21%21%402103080517017642515898157e263b%2112000035223491793%21sea%21NO%210%21AB&curPageLogUid=Qu6QuWamcjeF&search_p4p_id=202312050017314458330751035420000061231_1) |
 | 8        | Bearings (10X15X4 mm)| 2       | [Link](https://www.aliexpress.com/item/1005001430858306.html?spm=a2g0o.productlist.main.23.78af5e478XrjSV&algo_pvid=7c1629e0-c9ce-450a-afde-c9cf229a25d0&algo_exp_id=7c1629e0-c9ce-450a-afde-c9cf229a25d0-11&pdp_ext_f=%7B%22sku_id%22%3A%2212000026254096739%22%7D&pdp_npi=3%40dis%21NOK%2168.8%2137.13%21%21%21%21%21%40211bf31616768939368471987d06ec%2112000026254096739%21sea%21NO%210&curPageLogUid=MCpq11QLUcfW) |
 | 9        | Arduino Mega          | 1        | [todo](arduino_mega_link) |
+| 10       | Carbon fibre rod (10x8x1000mm) cut to 250mmx2           | 1        | [Link](https://www.elefun.no/p/prod.aspx?v=25967) |
+| 9        |ACS723 current sensor for torque control (optional)      | 1        | [Link](https://learn.sparkfun.com/tutorials/current-sensor-breakout-acs723-hookup-guide/all) |
 
 
