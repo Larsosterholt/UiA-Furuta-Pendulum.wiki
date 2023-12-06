@@ -15,6 +15,6 @@ The following table lists all the components required for the Furuta Pendulum pr
 | 8        | Bearings (10X15X4 mm)| 2       | [Link](https://www.aliexpress.com/item/1005001430858306.html?spm=a2g0o.productlist.main.23.78af5e478XrjSV&algo_pvid=7c1629e0-c9ce-450a-afde-c9cf229a25d0&algo_exp_id=7c1629e0-c9ce-450a-afde-c9cf229a25d0-11&pdp_ext_f=%7B%22sku_id%22%3A%2212000026254096739%22%7D&pdp_npi=3%40dis%21NOK%2168.8%2137.13%21%21%21%21%21%40211bf31616768939368471987d06ec%2112000026254096739%21sea%21NO%210&curPageLogUid=MCpq11QLUcfW) |
 | 9        | Arduino Mega 2560         | 1        | [Link](https://store.arduino.cc/products/arduino-mega-2560-rev3) |
 | 10       | Carbon fibre rod (10x8x1000mm) cut to 2x250mm           | 1        | [Link](https://www.elefun.no/p/prod.aspx?v=25967) |
-| 9        |ACS723 current sensor for torque control (optional)      | 1        | [Link](https://learn.sparkfun.com/tutorials/current-sensor-breakout-acs723-hookup-guide/all) |
-
+| 11        |ACS723 current sensor for torque control (optional)      | 1        | [Link](https://learn.sparkfun.com/tutorials/current-sensor-breakout-acs723-hookup-guide/all) |
+|12|50mm PVC pipe (250mm length)|1||
 
